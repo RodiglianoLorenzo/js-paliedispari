@@ -18,21 +18,34 @@ function pc_number_random() {
 let number = pc_number_random();
 
 const somma = number + numb;
+let check;
+
 
 function check_pari_dispari() {
     if (somma % 2 === 0) {
-        console.log("The number pari");
+        check = 'pari'
+        console.log("E pari ");
 
     } else {
-        console.log("the number is dispari");
+        check = 'dispari'
+        console.log("E dispari");
 
     }
 
     console.log(somma);
-
-
     console.log(number, numb);
 
+    return check;
+
 }
+
+if (pari_dispari === check){
+    console.log("YOU WON");
+    
+} else{
+    console.log("YOU LOST");
+    
+}
+
 
 check_pari_dispari();
